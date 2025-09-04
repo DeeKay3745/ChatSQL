@@ -1,0 +1,11 @@
+langchain
+langchain-community
+langchain-openai
+langchain-groq
+
+python-dotenv
+streamlit
+fastapi
+uvicorn
+langserve
+sse-starlette
